@@ -4,9 +4,7 @@ github link: https://github.com/SudhanshuBiswas01/Day27_.git
 
 # Question A: Data Quality Diagnosis
 
-
 ## Problem 1:  delivery_time_mins = 0 (214 rows)
-
 
 **Classification:** Data Entry Error
 
